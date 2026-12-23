@@ -1,0 +1,35 @@
+# Rahasia dan kredensial — jangan pernah masuk repo
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*stream-key*
+*stream_key*
+!panduan/02-login-aman-tanpa-stream-key.md
+*secret*
+*token*
+*password*
+credentials*.json
+
+# Rekaman dan media besar
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.wav
+*.mp3
+rekaman/
+recordings/
+
+# Berkas sistem dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Cadangan sementara
+*.bak
+*.tmp
